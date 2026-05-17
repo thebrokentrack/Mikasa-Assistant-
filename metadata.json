@@ -1,0 +1,7 @@
+{
+  "name": "Mikasa - Elite AI Voice Assistant",
+  "description": "A sophisticated, witty, and powerful AI voice assistant created by Mr Shahid.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
